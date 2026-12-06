@@ -87,6 +87,7 @@ export const leadership = [
     institution: 'Grades X–XI',
     detail: 'Served as Director of Modern School\'s Vyom Astronomy Club for two consecutive academic years, leading one of the school\'s most active STEM societies. Responsible for planning astronomy programmes, organizing workshops, and encouraging scientific curiosity.',
     certificate: 'https://blobs.vusercontent.net/blob/Ishan%20Jain%20House%20Captian%20Razia%20Sultan%20House-1CB1835E-gzDhFUrpcY1BOwFm4pGluzTL8HslgD.pdf',
+    certificateImage: '/images/house-captain-certificate.png',
     images: ['/images/vyom-astronomy.png']
   }
 ]

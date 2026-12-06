@@ -77,10 +77,23 @@ export default function AboutPage() {
                   <span className="leadership-inst">{item.institution}</span>
                 </div>
                 <p>{item.detail}</p>
-                {'certificate' in item && item.certificate && (
-                  <div className="leadership-certificate">
-                    <iframe src={item.certificate} title={`${item.role} appointment certificate`} loading="lazy" />
-                  </div>
+                {'certificateImage' in item && item.certificateImage && (
+                  <figure className="leadership-certificate">
+                    <img
+                      src={item.certificateImage}
+                      alt={`${item.role} certificate, issued by Modern School, Vasant Vihar, Ref MSVV/2026-27/183`}
+                      width={1469}
+                      height={2200}
+                      loading="lazy"
+                    />
+                    {'certificate' in item && item.certificate && (
+                      <figcaption>
+                        <a className="leadership-certificate-link" href={item.certificate} target="_blank" rel="noopener noreferrer">
+                          Open full PDF
+                        </a>
+                      </figcaption>
+                    )}
+                  </figure>
                 )}
                 {item.images && item.images.length > 0 && (
                   <div className="leadership-images">

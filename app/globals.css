@@ -65,7 +65,11 @@ button { font: inherit; }
 .leadership-images { display: flex; gap: 14px; margin-top: 12px; flex-wrap: wrap; }
   .leadership-images img { max-width: 180px; height: 140px; object-fit: contain; background: var(--deep); border: 1px solid var(--line); border-radius: 4px; padding: 4px; }
   .leadership-certificate { width: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 4px; background: var(--background); }
-  .leadership-certificate iframe { display: block; width: 100%; height: min(72vh, 760px); min-height: 520px; border: 0; }
+  .leadership-certificate { margin: 0; }
+.leadership-certificate img { display: block; width: 100%; height: auto; }
+.leadership-certificate figcaption { display: flex; justify-content: flex-end; padding: 6px 12px; border-top: 1px solid var(--line); }
+.leadership-certificate-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+.leadership-certificate-link:hover { color: var(--foreground); }
 
 
 /* Research & Writing Expanded */
