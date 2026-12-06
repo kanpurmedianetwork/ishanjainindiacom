@@ -80,13 +80,13 @@ export const leadership = [
     role: 'House Captain – Razia Sultan House',
     institution: 'Modern School, Vasant Vihar | Class XI-A · 2026–2027',
     detail: 'Appointed House Captain for the 2026–27 academic session, entrusted with providing leadership, coordinating house activities, and encouraging active student participation.',
-    certificate: 'https://blobs.vusercontent.net/blob/Ishan%20Jain%20House%20Captian%20Razia%20Sultan%20House-1CB1835E-gzDhFUrpcY1BOwFm4pGluzTL8HslgD.pdf',
     images: ['/images/house-captain-1.jpg', '/images/house-captain-2.jpg', '/images/house-captain-3.png']
   },
   {
     role: 'Director – Vyom Astronomy Club',
     institution: 'Grades X–XI',
     detail: 'Served as Director of Modern School\'s Vyom Astronomy Club for two consecutive academic years, leading one of the school\'s most active STEM societies. Responsible for planning astronomy programmes, organizing workshops, and encouraging scientific curiosity.',
+    certificate: 'https://blobs.vusercontent.net/blob/Ishan%20Jain%20House%20Captian%20Razia%20Sultan%20House-1CB1835E-gzDhFUrpcY1BOwFm4pGluzTL8HslgD.pdf',
     images: ['/images/vyom-astronomy.png']
   }
 ]
